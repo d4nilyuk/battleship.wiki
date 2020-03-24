@@ -24,8 +24,11 @@ Audio Styles
 
 # Game screens and flow
 
+
+
 # User Interface
 
 # Gameplay
+Game starts when two players randomly assign their boats on the field. 
 
 # Assets
