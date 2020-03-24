@@ -20,15 +20,28 @@ Player to destroy all opponents ships wins the game.
 
 Visual Styles
 
+
 Audio Styles
 
 # Game screens and flow
 
-
-
 # User Interface
 
 # Gameplay
-Game starts when two players randomly assign their boats on the field. 
 
 # Assets
+
+## Sprites
+
+Ships
+Use different sprites to represent  the ships
+- Small ship (1 box)
+- Medium ship (2 box)
+- Large ship (3 box)
+- Extra Large Ship (4 box)
+
+Explosions
+- Explosion sprite for when ship is hit
+
+Water Splash
+- Splash when attack is miss and hit on water
