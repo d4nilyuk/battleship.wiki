@@ -1,1 +1,1 @@
-Welcome to the battleship wiki!
+1. Team 05
