@@ -45,15 +45,15 @@ Game Screen -
 
 
 # Gameplay
-1.Start of the game 
+1. Start of the game 
 
 -The game starts after each player randomly assign ships on the field. 
 
-2.First Round
+2. First Round
 
 The first round starts after the decision who is going to be the first. Each player says the number and the letter that they want to shot. The receiver should tell if their opponent has missed or not and respond with a letter and a number correspondingly. 
 
-3.End of the game
+3. End of the game
 
 -The game lasts until one of the players loses all of the ships.
 
