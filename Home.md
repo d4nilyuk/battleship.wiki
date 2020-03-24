@@ -19,11 +19,12 @@ Players take a turn in calling shots/explosions on opponents ships location on t
 Player to destroy all opponents ships wins the game.
 
 Visual Styles
-
+The main interface of the game is composed of the background of the battleship. The Play Game is located in the center of the interface and is eye-catching. The game sounds, game settings and game rules tutorial are located below the Play Game. The size changes in a decreasing manner. The name of the game 'BATTLESHIP' is located directly above the interface. After clicking Play Game, the game board and pieces will occupy the entire main interface, and players can manipulate the pieces to play the game. If the game is over, players can choose to restart the game or return to the main interface.
 
 Audio Styles
 
 # Game screens and flow
+The main interface of the game is composed of the background of the battleship. The Play Game is located in the center of the interface and is eye-catching. The game sounds, game settings and game rules tutorial are located below the Play Game. The size changes in a decreasing manner. The name of the game 'BATTLESHIP' is located directly above the interface. After clicking Play Game, the game board and pieces will occupy the entire main interface, and players can manipulate the pieces to play the game. If the game is over, players can choose to restart the game or return to the main interface
 
 # User Interface
 Main menu -
