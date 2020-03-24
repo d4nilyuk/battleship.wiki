@@ -13,9 +13,9 @@ Game: Battleship
 
 Description
 
-Battleship game is a two player strategy game which consists of ships placed on a 2D board/grid.
-Each players place their ships on their representation of the 2D board with the opponents ships concealed.
-Players takes turn in calling shots/explosions on opponents ships location on the board and if the location contains a ship it is a hit else it's a miss.
+Battleship game is a two-player strategy game that consists of ships placed on a 2D board/grid.
+Each player places their ships on their representation of the 2D board with the opponents ships concealed.
+Players take a turn in calling shots/explosions on opponents ships location on the board and if the location contains a ship it is a hit else it's a miss.
 Player to destroy all opponents ships wins the game.
 
 Visual Styles
@@ -51,7 +51,7 @@ Game Screen -
 
 2. First Round
 
-The first round starts after the decision who is going to be the first. Each player says the number and the letter that they want to shot. The receiver should tell if their opponent has missed or not and respond with a letter and a number correspondingly. 
+-The first round starts after the decision who is going to be the first. Each player calling the number and the letter that they want to shot. The receiver should tell if their opponent has missed or not and respond with a letter and a number correspondingly. 
 
 3. End of the game
 
