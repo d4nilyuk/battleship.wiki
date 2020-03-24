@@ -31,7 +31,7 @@ Audio Styles
 
 # Assets
 
-## Sprites
+## Sprites Images
 
 Ships
 Use different sprites to represent  the ships
@@ -45,3 +45,13 @@ Explosions
 
 Water Splash
 - Splash when attack is miss and hit on water
+
+## Sound samples
+
+- Attack sound
+- Explosion sound
+- Water splash sound
+- Game start sound
+- Game end sound
+- Victory sound
+- Background music/sound
