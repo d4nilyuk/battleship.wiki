@@ -28,6 +28,11 @@ Audio Styles
 # User Interface
 Main menu -
 * Play background music as the user starts the game.
+* Play any music when player clicks any button on the screen.
+* Allow user to mute the sound effect.
+* Guide player to other screen.
+* Show the beginning with introduction and basic graphics.
+
 
 # Gameplay
 The game starts after each player randomly assign ships on the field. The first round starts after the decision who is going to be the first. Each player says the number and the letter that they want to shot. The receiver should tell if their opponent has missed or not and respond with a letter and a number correspondingly. The game lasts until one of the players loses all of the ships.
