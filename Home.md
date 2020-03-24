@@ -1,3 +1,15 @@
+[Team and Title Details](#Team-and-Title-Details)
+
+[Overview of the gameplay](#Overview-of-the-gameplay)
+
+[Game screens and flow](#Game-screens-and-flow)
+
+[User Interface](#User-Interface)
+
+[Gameplay](#Gameplay)
+
+[Assets](#Assets)
+
 # Team and Title Details
 
 Game: Battleship
