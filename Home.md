@@ -36,6 +36,13 @@ Main menu -
 * Additionally, option buttons which help user to edit the page to their convenience.
 * Share the links for external communication such as facebook page or any feedbacks.
 
+Game Screen - 
+* Battle score of the player.
+* Show their own side of players remaining in the game.
+* Display the number of ships on the opponent side.
+* Exit button which allows user to go back to the menu.
+* Restart or start button for the game.
+
 
 # Gameplay
 The game starts after each player randomly assign ships on the field. The first round starts after the decision who is going to be the first. Each player says the number and the letter that they want to shot. The receiver should tell if their opponent has missed or not and respond with a letter and a number correspondingly. The game lasts until one of the players loses all of the ships.
