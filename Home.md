@@ -32,6 +32,9 @@ Main menu -
 * Allow user to mute the sound effect.
 * Guide player to other screen.
 * Show the beginning with introduction and basic graphics.
+* Show how to play and the history of the game.
+* Additionally, option buttons which help user to edit the page to their convenience.
+* Share the links for external communication such as facebook page or any feedbacks.
 
 
 # Gameplay
