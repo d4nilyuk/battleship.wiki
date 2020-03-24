@@ -26,6 +26,8 @@ Audio Styles
 # Game screens and flow
 
 # User Interface
+Main menu -
+* Play background music as the user starts the game.
 
 # Gameplay
 
