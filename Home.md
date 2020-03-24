@@ -36,8 +36,7 @@ The main interface of the game is composed of the background of the battleship. 
 Audio Styles
 
 # Game screens and flow
-The main interface of the game is composed of the background of the battleship. The Play Game is located in the center of the interface and is eye-catching. The game sounds, game settings and game rules tutorial are located below the Play Game. The size changes in a decreasing manner. The name of the game 'BATTLESHIP' is located directly above the interface. After clicking Play Game, the game board and pieces will occupy the entire main interface, and players can manipulate the pieces to play the game. If the game is over, players can choose to restart the game or return to the main interface
-
+The main interface of the game is composed of the background of the battleship. The Play Game is located in the center of the interface and is eye-catching. The game sounds, game settings and game rules tutorial are located below the Play Game. The size changes in a decreasing manner. The name of the game 'BATTLESHIP' is located directly above the interface. After clicking Play Game, the game board and pieces will occupy the entire main interface. The player can control the pieces to play the game. The player can click different types of ships to place them, and click different positions to attack. A miss is a special effect of a splash. If the game is over, players can choose to restart the game or return to the main interface.
 # User Interface
 Main menu -
 * Play background music as the user starts the game.
