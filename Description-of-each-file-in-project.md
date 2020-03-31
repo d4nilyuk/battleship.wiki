@@ -72,5 +72,5 @@
 ## Tile.vb 
 * used to locate ships and objects.
 
-##TileView.vb 
+## TileView.vb 
 * need help with this.
