@@ -20,6 +20,7 @@ Game: Battleship
 - Mishal
 - Donghang
 - Visha
+- Aaryan
 
 # Overview of the gameplay
 
