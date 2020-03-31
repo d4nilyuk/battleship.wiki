@@ -14,14 +14,31 @@
 # src folder
 
 ## DeploymentController
+* controls related to what happens and what is he state of game when it's deployed.
+
 ## DiscoveryController
+* controls related to what is happening with the grid of the game at an instance.
+
 ## EndingGameController
+* controls related to the end of game.
+
 ## GameController
+* controls to run and show whats happening in the game.
+
 ## GameResources
+* controls the calling of images and sounds from resource folder.
+
 ## GameState
+* controls related to what is happening in the game at an instance.
+
 ## HighScoreController
+* controls related to tracking and display of the high score in the game.
+
 ## MenuController
+* controls related to display the menu and management of redirection in the game.
+
 ## UtilityFunctions
+* controls relate to inputs and action to take related to trackpad or mouse of the device.
 
 ***
 
