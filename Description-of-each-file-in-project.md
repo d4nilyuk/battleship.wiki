@@ -27,49 +27,49 @@
 
 # Model/src
 
-##AIHardPlayer.vb 
+## AIHardPlayer.vb 
 * AI goes in hard mode with this.
 
-##AIMediumPlayer.vb 
+## AIMediumPlayer.vb 
 * AI goes in medium mode with this.
 
-##AIOption.vb 
+## AIOption.vb 
 * difficulty of AI list.
 
-##AIPlayer.vb 
+## AIPlayer.vb 
 * controls AI on based on its difficulty level.
 
-##AttackResult.vb 
+## AttackResult.vb 
 * score after the shot.
 
-##BattleShipsGame.vb 
+## BattleShipsGame.vb 
 * mainly controls the game.
 
-##Direction.vb 
+## Direction.vb 
 * to set the direction of player.
 
-##ISeaGrid.vb 
+## ISeaGrid.vb 
 * grid of the game.
 
-##Player.vb 
+## Player.vb 
 * controlls of the player.
 
-##ResultOfAttack.vb 
+## ResultOfAttack.vb 
 * result of an attack.
 
-##SeaGrid.vb 
+## SeaGrid.vb 
 * map at which ships are sailed.
 
-##SeaGridAdapter.vb 
+## SeaGridAdapter.vb 
 * used to change the view of the player.
 
-##Ship.vb 
+## Ship.vb 
 * controlls of the ship.
 
-##ShipName.vb 
+## ShipName.vb 
 * names of the ships.
 
-##Tile.vb 
+## Tile.vb 
 * used to locate ships and objects.
 
 ##TileView.vb 
