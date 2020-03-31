@@ -24,6 +24,11 @@
 
 * Example: int, float, string, etc.\
 
+# Conversion of VB code to C#
+## Tools used-
+* developerfusion VB to C# converter
+* Telerik
+
 
 ## Current available documentation
 
