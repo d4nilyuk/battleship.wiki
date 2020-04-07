@@ -2,8 +2,8 @@
 
 ***
 
-### PascalCode for classes
-### Camal Code for variables, methods
+### Pascal Case for classes
+### Camal Case for variables, methods
 
 ***
 
