@@ -9,6 +9,8 @@ https://www.developerfusion.com/tools/convert/vb-to-csharp/
 - Low entry barrier
 - Add images and content links to wiki
 - It is convenient for others to participate in the project
+- Don't worry about losing documents
+- The editor is very concise and suitable for sorting and categorizing files.
 
 ## Developer fusion
 - Copy paste source code to convert
