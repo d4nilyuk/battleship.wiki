@@ -1,7 +1,9 @@
 # The code standard for the C# is PascalCode.
 
 
-# PascalCode 
+# PascalCode for classes
+# Camal Code for variables, methods
+
 # 1. Use the Screaming Caps 
 
 * Declaration of the method: incrementVar();
@@ -20,4 +22,6 @@
 
 * Example: int, float, string, etc.\
 
+References:
 
+https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md
