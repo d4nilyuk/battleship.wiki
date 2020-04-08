@@ -3,7 +3,7 @@
 ***
 
 ### Pascal Case for classes
-### Camal Case for variables, methods
+### Camel Case for variables, methods
 
 ***
 
