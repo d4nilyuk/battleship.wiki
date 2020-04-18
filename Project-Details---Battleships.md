@@ -28,6 +28,7 @@
 ## Tools used-
 * developerfusion VB to C# converter
 * Telerik
+* Visual Studio extension
 
 
 ## Current available documentation
